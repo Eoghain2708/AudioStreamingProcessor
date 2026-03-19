@@ -1,0 +1,9 @@
+playId,userEmail,trackTitle,artist,durationSeconds,genre,playTimestamp,rating
+1,user1@email.com,Blinding Lights,The Weeknd,200,Pop,2025-03-01T10:00:00,5
+2,user2@email.com,Bohemian Rhapsody,Queen,354,Rock,2025-03-01T11:00:00,5
+3,user3@email.com,Unknown Song,Unknown Artist,-50,Pop,2025-03-01T12:00:00,3
+4,user4@email.com,Song A,Artist A,180,Jazz,invalid-date,4
+5,user1@email.com,Song B,Artist B,210,Pop,2025-03-02T09:00:00,2
+6,bademail.com,Song C,Artist C,190,Rock,2025-03-02T10:00:00,3
+7,user2@email.com,Song D,Artist D,240,Rock,2025-03-02T11:00:00,6
+8,user3@email.com,Song E,Artist E,220,Pop,2025-03-02T12:00:00,4
